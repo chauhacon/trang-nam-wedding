@@ -52,7 +52,40 @@
     { "slug": "ban-tien-anh", "prefix": "Thân mời", "name": "Bạn Tiến Anh", "events": ["nha-gai", "nha-trai"] },
     { "slug": "ban-mai-duc-anh", "prefix": "Thân mời", "name": "Bạn Mai Đức Anh", "events": ["nha-gai", "nha-trai"] },
     { "slug": "ban-hoang-huy", "prefix": "Thân mời", "name": "Bạn Hoàng Huy", "events": ["nha-gai", "nha-trai"] },
-    { "slug": "ban-kim-duong", "prefix": "Thân mời", "name": "Bạn Kim Dương", "events": ["nha-gai", "nha-trai"] }
+    { "slug": "ban-kim-duong", "prefix": "Thân mời", "name": "Bạn Kim Dương", "events": ["nha-gai", "nha-trai"] },
+    { "slug": "nguyen-xu-nguoi-thuong", "prefix": "Thân mời", "name": "Nguyên Xu & người thương", "events": ["nha-gai", "nha-trai"] },
+    { "slug": "hoang-thanh", "prefix": "Thân mời", "name": "Hoàng Thành", "events": ["nha-gai", "nha-trai"] },
+    { "slug": "bui-tu", "prefix": "Thân mời", "name": "Bùi Tú", "events": ["nha-gai", "nha-trai"] },
+    { "slug": "ngai-huy", "prefix": "Thân mời", "name": "Ngài Huy", "events": ["nha-gai", "nha-trai"] },
+    { "slug": "gia-dinh-anh-trong-minh", "prefix": "Thân mời", "name": "Gia đình anh Trọng Minh", "events": ["nha-gai", "nha-trai"] },
+    { "slug": "thanh-nga-nguoi-thuong", "prefix": "Thân mời", "name": "Thanh Nga & người thương", "events": ["nha-gai", "nha-trai"] },
+    { "slug": "be-khanh-iu", "prefix": "Thân mời", "name": "Bé Khánh iu", "events": ["nha-gai", "nha-trai"] },
+    { "slug": "con-zai-thang", "prefix": "Thân mời", "name": "Con zai Thắng", "events": ["nha-gai", "nha-trai"] },
+    { "slug": "anh-minh-hieu-nguoi-thuong", "prefix": "Thân mời", "name": "Anh Minh Hiếu & người thương", "events": ["nha-gai", "nha-trai"] },
+    { "slug": "gia-dinh-co-huong", "prefix": "Thân mời", "name": "Gia đình cô Hương", "events": ["nha-gai", "nha-trai"] },
+    { "slug": "gia-dinh-co-bui-hien", "prefix": "Thân mời", "name": "Gia đình cô Bùi Hiền", "events": ["nha-gai", "nha-trai"] }
   ],
-  "groom": []
+  "groom": [
+    { "slug": "ban-misha-nguoi-ay", "prefix": "Thân mời", "name": "Bạn Misha & người ấy", "events": ["nha-trai"] },
+    { "slug": "ban-phuc", "prefix": "Thân mời", "name": "Bạn Phúc", "events": ["nha-trai"] },
+    { "slug": "anh-hung", "prefix": "Thân mời", "name": "Anh Hùng", "events": ["nha-trai"], "notes": "Đá" },
+    { "slug": "em-thanh-tran-pknova", "prefix": "Thân mời", "name": "Em Thành Trần PkNova", "events": ["nha-trai"] },
+    { "slug": "anh-quang-nguoi-thuong", "prefix": "Thân mời", "name": "Anh Quang & người thương", "events": ["nha-trai"] },
+    { "slug": "ban-van-anh", "prefix": "Thân mời", "name": "Bạn Vân Anh", "events": ["nha-trai"] },
+    { "slug": "gia-dinh-anh-hieu", "prefix": "Thân mời", "name": "Gia đình anh Hiếu", "events": ["nha-trai"], "notes": "BOO" },
+    { "slug": "gia-dinh-chi-linh", "prefix": "Thân mời", "name": "Gia đình chị Linh", "events": ["nha-trai"], "notes": "BOO" },
+    { "slug": "gia-dinh-anh-linh", "prefix": "Thân mời", "name": "Gia đình anh Linh", "events": ["nha-trai"], "notes": "BOO" },
+    { "slug": "gia-dinh-anh-bach", "prefix": "Thân mời", "name": "Gia đình anh Bách", "events": ["nha-trai"], "notes": "BOO" },
+    { "slug": "anh-manh-mi-nguoi-thuong", "prefix": "Thân mời", "name": "Anh Mạnh Mì & người thương", "events": ["nha-trai"], "notes": "Garena" },
+    { "slug": "anh-trieu-anh", "prefix": "Thân mời", "name": "Anh Triều Anh", "events": ["nha-trai"] },
+    { "slug": "ban-nam-nguoi-thuong", "prefix": "Thân mời", "name": "Bạn Nam & người thương", "events": ["nha-trai"] },
+    { "slug": "gia-dinh-ban-linh-hoang", "prefix": "Thân mời", "name": "Gia đình bạn Linh Hoàng", "events": ["nha-trai"] },
+    { "slug": "thu-phuong-edward", "prefix": "Thân mời", "name": "Thu Phương & Edward", "events": ["nha-trai"] },
+    { "slug": "ban-hoang", "prefix": "Thân mời", "name": "Bạn Hoàng", "events": ["nha-trai"] },
+    { "slug": "gia-dinh-anh-thong", "prefix": "Thân mời", "name": "Gia đình anh Thông", "events": ["nha-trai"], "notes": "BOO" },
+    { "slug": "em-duc-nguoi-thuong", "prefix": "Thân mời", "name": "Em Đức & người thương", "events": ["nha-trai"], "notes": "Dentium" },
+    { "slug": "em-thu-an", "prefix": "Thân mời", "name": "Em Thu An", "events": ["nha-trai"], "notes": "Dentium" },
+    { "slug": "em-chu-linh", "prefix": "Thân mời", "name": "Em Chu Linh", "events": ["nha-trai"], "notes": "Dentium" },
+    { "slug": "em-nguyen", "prefix": "Thân mời", "name": "Em Nguyên", "events": ["nha-trai"], "notes": "Dentium" }
+  ]
 }
