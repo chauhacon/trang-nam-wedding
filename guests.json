@@ -63,7 +63,8 @@
     { "slug": "con-zai-thang", "prefix": "Thân mời", "name": "Con zai Thắng", "events": ["nha-gai", "nha-trai"] },
     { "slug": "anh-minh-hieu-nguoi-thuong", "prefix": "Thân mời", "name": "Anh Minh Hiếu & người thương", "events": ["nha-gai", "nha-trai"] },
     { "slug": "gia-dinh-co-huong", "prefix": "Thân mời", "name": "Gia đình cô Hương", "events": ["nha-gai", "nha-trai"] },
-    { "slug": "gia-dinh-co-bui-hien", "prefix": "Thân mời", "name": "Gia đình cô Bùi Hiền", "events": ["nha-gai", "nha-trai"] }
+    { "slug": "gia-dinh-co-bui-hien", "prefix": "Thân mời", "name": "Gia đình cô Bùi Hiền", "events": ["nha-gai", "nha-trai"] },
+    { "slug": "em-duc-bo", "prefix": "Thân mời", "name": "Em Đức Bo", "events": ["nha-gai", "nha-trai"] }
   ],
   "groom": [
     { "slug": "ban-misha-nguoi-ay", "prefix": "Thân mời", "name": "Bạn Misha & người ấy", "events": ["nha-trai"] },
